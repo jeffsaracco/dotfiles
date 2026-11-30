@@ -460,6 +460,16 @@
       "skillFolderHash": "2be0d86d481d1bb29c62e11ef37b78d27d01b478",
       "installedAt": "2026-11-21T01:27:28.331Z",
       "updatedAt": "2026-11-21T01:27:28.331Z"
+    },
+    "better-design": {
+      "source": "Moddingflow/better-design",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/Moddingflow/better-design.git",
+      "commit": "c373ad7fa122b8c0d63b1be756443cc93a56e71d",
+      "skillPath": "skills/better-design/SKILL.md",
+      "skillFolderHash": "cc8574a13c1885809eab5732b194fb935214f102",
+      "installedAt": "2026-11-30T22:01:19.947Z",
+      "updatedAt": "2026-11-30T22:01:19.947Z"
     }
   },
   "dismissed": {
