@@ -23,8 +23,7 @@ local ok_rar, rar = pcall(require, "rex_agent_restore")
 if ok_rar and type(rar) == "table" then rar.setup({ bin = "/opt/homebrew/bin/rex-agent-restore" }) end
 -- <<< rex-agent-restore <<<
 
-
-local amber = dofile(os.getenv("HOME") .. "/.local/share/rex/amber/amber.lua")
+local amber = dofile("/opt/homebrew/opt/amber-rex/libexec/amber.lua")
 
 amber.setup({
   plugins = {
