@@ -9,8 +9,8 @@ Supported platforms:
 - Current Ubuntu and Debian releases
 - GitHub Codespaces based on Ubuntu or Debian
 
-Linux installs the checksum-verified Neovim 0.12.5 release under
-`~/.local/lib`; macOS uses Homebrew's current stable Neovim.
+Linux installs the checksum-verified Neovim 0.12.5 release from
+`neovim/neovim-releases` (built for older glibc) under `~/.local/lib`; macOS uses Homebrew's current stable Neovim.
 
 ## Install
 
