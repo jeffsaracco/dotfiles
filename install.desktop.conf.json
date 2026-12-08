@@ -9,7 +9,8 @@
   {
     "link": {
       "~/.config/aerospace": "home/config/aerospace",
-      "~/.config/alacritty": "home/config/alacritty"
+      "~/.config/alacritty": "home/config/alacritty",
+      "~/.config/vorssaint": "home/config/vorssaint"
     }
   }
 ]
