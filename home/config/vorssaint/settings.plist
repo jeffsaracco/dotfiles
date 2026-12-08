@@ -918,7 +918,7 @@
 		<key>notchHoverInFullscreen</key>
 		<false/>
 		<key>notchIdleContent</key>
-		<string>agents</string>
+		<string>music</string>
 		<key>notchIncludeOtherPlayers</key>
 		<true/>
 		<key>notchInputSource</key>
@@ -1461,7 +1461,7 @@
 		<key>screenshotWatermarkPresets</key>
 		<string>[]</string>
 		<key>screenshotWatermarkStyle</key>
-		<string>{"rotation":0,"anchor":"bottomTrailing","opacity":0.4,"size":0.3,"color":"white","kind":"none","text":""}</string>
+		<string>{"color":"white","kind":"none","text":"","size":0.3,"rotation":0,"anchor":"bottomTrailing","opacity":0.4}</string>
 		<key>scrollHorizontalEnabled</key>
 		<false/>
 		<key>scrollHorizontalModifier</key>
