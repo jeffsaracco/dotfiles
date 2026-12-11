@@ -48,6 +48,67 @@
           }
         ]
       }
+    ],
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "[ ! -f /Users/jeff/workspace/baxter-air-quality/claude-hook.sh ] || /bin/sh /Users/jeff/workspace/baxter-air-quality/claude-hook.sh",
+            "async": true,
+            "timeout": 30
+          }
+        ]
+      }
+    ],
+    "Notification": [
+      {
+        "matcher": "permission_prompt|elicitation_dialog|elicitation_url_dialog",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "[ ! -f /Users/jeff/workspace/baxter-air-quality/claude-hook.sh ] || /bin/sh /Users/jeff/workspace/baxter-air-quality/claude-hook.sh",
+            "async": true,
+            "timeout": 30
+          }
+        ]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "[ ! -f /Users/jeff/workspace/baxter-air-quality/claude-hook.sh ] || /bin/sh /Users/jeff/workspace/baxter-air-quality/claude-hook.sh",
+            "async": true,
+            "timeout": 30
+          }
+        ]
+      }
+    ],
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "[ ! -f /Users/jeff/workspace/baxter-air-quality/claude-hook.sh ] || /bin/sh /Users/jeff/workspace/baxter-air-quality/claude-hook.sh",
+            "async": true,
+            "timeout": 30
+          }
+        ]
+      }
+    ],
+    "SessionEnd": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "[ ! -f /Users/jeff/workspace/baxter-air-quality/claude-hook.sh ] || /bin/sh /Users/jeff/workspace/baxter-air-quality/claude-hook.sh",
+            "async": true,
+            "timeout": 30
+          }
+        ]
+      }
     ]
   },
   "worktree": {
