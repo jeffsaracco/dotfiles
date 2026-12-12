@@ -7,6 +7,10 @@
     "pr": "",
     "sessionUrl": false
   },
+  "permissions": {
+    "defaultMode": "auto"
+  },
+  "model": "fable",
   "hooks": {
     "PreToolUse": [
       {
@@ -55,8 +59,8 @@
           {
             "type": "command",
             "command": "[ ! -f /Users/jeff/workspace/baxter-air-quality/claude-hook.sh ] || /bin/sh /Users/jeff/workspace/baxter-air-quality/claude-hook.sh",
-            "async": true,
-            "timeout": 30
+            "timeout": 30,
+            "async": true
           }
         ]
       }
@@ -68,8 +72,8 @@
           {
             "type": "command",
             "command": "[ ! -f /Users/jeff/workspace/baxter-air-quality/claude-hook.sh ] || /bin/sh /Users/jeff/workspace/baxter-air-quality/claude-hook.sh",
-            "async": true,
-            "timeout": 30
+            "timeout": 30,
+            "async": true
           }
         ]
       }
@@ -80,8 +84,8 @@
           {
             "type": "command",
             "command": "[ ! -f /Users/jeff/workspace/baxter-air-quality/claude-hook.sh ] || /bin/sh /Users/jeff/workspace/baxter-air-quality/claude-hook.sh",
-            "async": true,
-            "timeout": 30
+            "timeout": 30,
+            "async": true
           }
         ]
       }
@@ -92,8 +96,8 @@
           {
             "type": "command",
             "command": "[ ! -f /Users/jeff/workspace/baxter-air-quality/claude-hook.sh ] || /bin/sh /Users/jeff/workspace/baxter-air-quality/claude-hook.sh",
-            "async": true,
-            "timeout": 30
+            "timeout": 30,
+            "async": true
           }
         ]
       }
@@ -104,8 +108,8 @@
           {
             "type": "command",
             "command": "[ ! -f /Users/jeff/workspace/baxter-air-quality/claude-hook.sh ] || /bin/sh /Users/jeff/workspace/baxter-air-quality/claude-hook.sh",
-            "async": true,
-            "timeout": 30
+            "timeout": 30,
+            "async": true
           }
         ]
       }
@@ -218,8 +222,5 @@
   "autoContinueAtUsageLimit": false,
   "teammateMode": "tmux",
   "remoteControlAtStartup": true,
-  "agentPushNotifEnabled": true,
-  "permissions": {
-    "defaultMode": "auto"
-  }
+  "agentPushNotifEnabled": true
 }
