@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "name": "blender-lpm-skill",
+  "owner": "ozanzeng",
+  "repo": "blender-lpm-skill",
+  "path": "skills/blender-lpm-skill",
+  "branch": "main",
+  "sha": "6264c26dc2417faabc3f786060d309f3b6c8e62c",
+  "source": "manual"
+}
