@@ -222,5 +222,6 @@
   "autoContinueAtUsageLimit": false,
   "teammateMode": "tmux",
   "remoteControlAtStartup": true,
+  "inputNeededNotifEnabled": true,
   "agentPushNotifEnabled": true
 }
