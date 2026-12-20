@@ -1,6 +1,6 @@
 {
   "env": {
-    "CLAUDE_CODE_EXPERIMENTAL_AGENT_TEAMS": "1"
+    "CLAUDE_CODE_EXPERIMENTAL_AGENT_TEAMS": 1
   },
   "attribution": {
     "commit": "",
@@ -169,6 +169,8 @@
       }
     }
   },
+  "spinnerTipsEnabled": false,
+  "clawdFileProgressEnabled": true,
   "modelSettings": {
     "claude-opus-5-5": {
       "effortLevel": "high",
@@ -217,10 +219,10 @@
       }
     }
   },
-  "theme": "custom:ui-themes:claude-warm",
+  "theme": "auto",
   "editorMode": "normal",
   "autoContinueAtUsageLimit": false,
-  "teammateMode": "tmux",
+  "teammateMode": "auto",
   "remoteControlAtStartup": true,
   "inputNeededNotifEnabled": true,
   "agentPushNotifEnabled": true
