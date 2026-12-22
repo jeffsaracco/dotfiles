@@ -214,7 +214,7 @@
       "effortLevel": "high"
     }
   },
-  "advisorModel": "fable",
+  "advisorModel": "opus",
   "pluginConfigs": {
     "cc-plugin-agents-md@builtin": {
       "options": {
